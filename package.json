@@ -1,6 +1,6 @@
 {
   "name": "@kiri-orm/cli",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Command-line tool for kiri-orm: generate and run migrations, sync models and generate DTOs for SQLite and Postgres.",
   "type": "module",
   "bin": {
@@ -15,10 +15,10 @@
     "clean": "echo nothing-to-clean"
   },
   "peerDependencies": {
-    "@kiri-orm/core": "^0.1.1 || ^0.2.0"
+    "@kiri-orm/core": "^0.1.1 || ^0.2.0 || ^0.3.0"
   },
   "devDependencies": {
-    "@kiri-orm/core": "^0.1.1 || ^0.2.0"
+    "@kiri-orm/core": "^0.1.1 || ^0.2.0 || ^0.3.0"
   },
   "files": [
     "src",
